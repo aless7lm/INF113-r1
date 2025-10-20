@@ -1,0 +1,26 @@
+*{margin: opx; padding: 0%;}
+.padre{
+    background-color: rgb(208, 255, 0);
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: rgb(255, 196, 242);
+    margin: 5px;
+    height: 15%;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.contendo{
+    background-color: rgb(127, 197, 255);
+    margin: 5px;
+    height: 70%;
+}
+.pie{
+    background-color: rgb(184, 209, 70);
+    margin: 5px;
+    height: 10%;
+}
